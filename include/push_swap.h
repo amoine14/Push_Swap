@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/09 10:08:16 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/09 13:16:31 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,8 @@
 
 typedef struct s_push_swap
 {
-	t_list	*pile_a;
-	t_list	*pile_b;
+	t_list	*stack_a;
+	t_list	*stack_b;
 }	t_push_swap;
 
 void	del(void *content);

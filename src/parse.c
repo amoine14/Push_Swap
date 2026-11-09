@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 17:10:51 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/09 11:26:29 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/09 13:18:01 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,14 +36,14 @@ void	parse_push_swap(char **av)
 	t_push_swap	data;
 
 	i = 1;
-	data.pile_a = NULL;
-	data.pile_b = NULL;
+	data.stack_a = NULL;
+	data.stack_b = NULL;
 	while (av[i])
 	{
 		nb = malloc(sizeof(int));
 		*nb = ft_atoi(av[i]);
-		ft_lstadd_back(&data.pile_a, ft_lstnew(nb));
+		ft_lstadd_back(&data.stack_a, ft_lstnew(nb));
 		i++;
 	}
-	print_stack(data.pile_a, data.pile_b);
+	print_stack(data.stack_a, data.stack_b);
 }

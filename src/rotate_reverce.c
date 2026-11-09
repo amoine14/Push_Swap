@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/09 09:58:26 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/09 10:12:50 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/09 13:17:47 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,16 +28,16 @@ static void	reverse_rotate(t_list **stack)
 
 void	rra(t_push_swap *data)
 {
-	reverse_rotate(&data->pile_a);
+	reverse_rotate(&data->stack_a);
 }
 
 void	rrb(t_push_swap *data)
 {
-	reverse_rotate(&data->pile_b);
+	reverse_rotate(&data->stack_b);
 }
 
 void	rrr(t_push_swap *data)
 {
-	reverse_rotate(&data->pile_a);
-	reverse_rotate(&data->pile_b);
+	reverse_rotate(&data->stack_a);
+	reverse_rotate(&data->stack_b);
 }
