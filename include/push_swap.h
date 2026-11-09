@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/06 17:58:37 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/09 10:08:16 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,5 +28,9 @@ void	sb(t_push_swap *data);
 void	ss(t_push_swap *data);
 void	pa(t_push_swap *data);
 void	pb(t_push_swap *data);
+void	rb(t_push_swap *data);
+void	ra(t_push_swap *data);
+void	rra(t_push_swap *data);
+void	rrb(t_push_swap *data);
 
 #endif
