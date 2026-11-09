@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   rotate.c                                          :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/09 09:09:24 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/09 13:17:34 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/09 09:09:24 by username         #+#    #+#              */
+/*   Updated: 2026/11/09 18:47:50 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ static void	rotate(t_list **stack)
 	t_list	*head;
 	t_list	*last;
 
+	if (!stack || !*stack || !(*stack)->next)
+		return ;
 	head = *stack;
 	last = ft_lstlast(*stack);
 	*stack = head->next;
