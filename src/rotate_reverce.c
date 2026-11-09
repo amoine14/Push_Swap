@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   rotate_reverce.c                                  :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/09 09:58:26 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/09 13:17:47 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/09 09:58:26 by username         #+#    #+#              */
+/*   Updated: 2026/11/09 19:42:28 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ static void	reverse_rotate(t_list **stack)
 	t_list	*last;
 	t_list	*second_last;
 
+	if (!stack || !*stack || !(*stack)->next)
+		return ;
 	second_last = *stack;
 	while (second_last->next->next)
 		second_last = second_last->next;
