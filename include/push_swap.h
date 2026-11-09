@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/06 16:36:57 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/06 17:58:37 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,18 @@
 
 # include "../ft_printf/libft.h"
 
-struct s_push_swap
+typedef struct s_push_swap
 {
 	t_list	*pile_a;
 	t_list	*pile_b;
-};
+}	t_push_swap;
+
+void	del(void *content);
+void	parse_push_swap(char **av);
+void	sa(t_push_swap *data);
+void	sb(t_push_swap *data);
+void	ss(t_push_swap *data);
+void	pa(t_push_swap *data);
+void	pb(t_push_swap *data);
 
 #endif

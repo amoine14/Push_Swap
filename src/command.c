@@ -6,30 +6,50 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:37:26 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/06 16:46:12 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/06 17:36:11 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../ft_printf/libft.h"
+#include "../include/push_swap.h"
 
-void	sa(t_list *pile_a)
+static void	swap(t_list *pile)
 {
 	void	*content;
 
-	if (ft_lstsize < 2)
+	if (ft_lstsize(pile) < 2)
 		return ;
-	content = pile_a->content;
-	pile_a->content = pile_a->next->content;
-	pile_a->next->content = content;
+	content = pile->content;
+	pile->content = pile->next->content;
+	pile->next->content = content;
 }
 
-void	sb(t_list *pile_b)
+void	sa(t_push_swap *data)
 {
-	void	*content;
+	swap(data->pile_a);
+}
 
-	if (ft_lstsize < 2)
+void	sb(t_push_swap *data)
+{
+	swap(data->pile_b);
+}
+
+void	ss(t_push_swap *data)
+{
+	swap(data->pile_a);
+	swap(data->pile_b);
+}
+
+void	pa(t_push_swap *data)
+{
+	void	*content_b;
+	t_list	*tmp;
+
+	tmp = data->pile_b;
+	data->pile_b = data->pile_b->next;
+	if (ft_lstsize(data->pile_b) < 1)
 		return ;
-	content = pile_b->content;
-	pile_b->content = pile_b->next->content;
-	pile_b->next->content = content;
+	content_b = data->pile_b->content;
+	ft_lstadd_front(&data->pile_a, ft_lstnew(content_b));
+	ft_lstdelone(tmp, del);
 }
