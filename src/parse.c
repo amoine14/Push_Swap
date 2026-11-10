@@ -6,7 +6,7 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 17:10:51 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 03:40:58 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,30 +47,41 @@ static int	test_entry(char *entry)
 	return (1);
 }
 
+static int	parse_one_number(char *entry, t_push_swap *data, int *number)
+{
+	long	tmp;
+	int		error;
+
+	if (!test_entry(entry))
+		return (0);
+	error = 0;
+	tmp = ft_atol_parsing(entry, &error);
+	if (error)
+		return (0);
+	if (has_duplicate(data->stack_a, (int) tmp))
+		return (0);
+	*number = (int) tmp;
+	if (!add_number(&data->stack_a, number))
+		return (0);
+	return (1);
+}
+
 int	parse_push_swap(int ac, char **av, t_push_swap *data)
 {
-	int		i;
-	int		*nb;
-	int		error;
-	long	tmp;
+	int	i;
+	int	*nb;
 
 	i = 1;
-	error = 0;
 	nb = malloc(sizeof(int) * (ac - 1));
 	if (!nb)
 		return (0);
 	while (av[i])
 	{
-		if (!test_entry(av[i]))
-			return (clean_parse(data, nb));
-		tmp = ft_atol_parsing(av[i], &error);
-		if (error || has_duplicate(data->stack_a, (int) tmp))
-			return (clean_parse(data, nb));
-		nb[i - 1] = (int) tmp;
-		if (!add_number(&data->stack_a, &nb[i - 1]))
+		if (!parse_one_number(av[i], data, &nb[i - 1]))
 			return (clean_parse(data, nb));
 		i++;
 	}
 	data->numbers = nb;
+	data->size = i - 1;
 	return (1);
 }

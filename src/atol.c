@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   atol_parse.c                                      :+:      :+:    :+:    */
+/*   atol.c                                            :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/10 01:05:50 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 01:44:41 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 03:57:17 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,8 +26,7 @@ static int	get_number_sign(const char *str, size_t *i)
 	return (sign);
 }
 
-static long convert_number(const char * str, size_t i,
-	int	sign, int *error)
+static long	convert_number(const char *str, size_t i, int sign, int *error)
 {
 	long	nb;
 	long	limit;

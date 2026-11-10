@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   ft_printf.c                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 12:58:10 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/03 13:04:50 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/02 12:58:10 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 02:42:13 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 

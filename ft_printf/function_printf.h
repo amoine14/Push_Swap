@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   function_printf.h                                 :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/10/29 09:04:02 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/04 09:14:07 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/10/29 09:04:02 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 02:43:08 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@
 # include <stdlib.h>
 # include <stdarg.h>
 # include <stddef.h>
-# include "libft.h"
+# include "../libft/libft.h"
 
 char	*str_upper(char *str);
 int		printchar(char c);

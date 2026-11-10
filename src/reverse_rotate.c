@@ -6,9 +6,11 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/09 09:58:26 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 02:34:26 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "push_swap.h"
 
 static void	reverse_rotate(t_list **stack)
 {

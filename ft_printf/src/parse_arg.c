@@ -3,15 +3,14 @@
 /*                                                       :::      ::::::::    */
 /*   parse_arg.c                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/10/29 10:52:45 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/03 13:04:18 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/10/29 10:52:45 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 02:42:10 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../function_printf.h"
-#include <stdio.h>
 
 static int	flag_nb(const char *s, va_list *args)
 {

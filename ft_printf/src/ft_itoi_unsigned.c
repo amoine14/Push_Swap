@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   ft_itoi_unsigned.c                                :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 13:50:36 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/03 13:05:21 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/02 13:50:36 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 02:42:13 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 

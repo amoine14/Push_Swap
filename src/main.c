@@ -6,7 +6,7 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 17:24:38 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 03:58:59 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,7 @@ int	main(int ac, char **av)
 	data.numbers = NULL;
 	if (!parse_push_swap(ac, av, &data))
 		return (1);
+	data.disorder = compute_disorder(data.numbers, data.size);
 	clean_push_swap(&data);
 	return (0);
 }

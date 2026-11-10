@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   printvalue.c                                      :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 11:20:42 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/03 13:05:22 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/02 11:20:42 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 02:42:10 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 

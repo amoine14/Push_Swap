@@ -3,15 +3,14 @@
 /*                                                       :::      ::::::::    */
 /*   ft_str.c                                          :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/10/29 09:34:50 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/03 13:04:36 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/10/29 09:34:50 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 02:42:12 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../function_printf.h"
-#include "../libft.h"
 
 char	*str_upper(char *str)
 {

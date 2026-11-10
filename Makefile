@@ -23,7 +23,7 @@ SRCS = src/main.c \
        src/medium.c \
        src/complex.c \
        src/disorder.c \
-       src/adaptative.c
+       src/adaptive.c
 
 OBJS = $(SRCS:.c=.o)
 
@@ -39,7 +39,7 @@ $(LIBFT):
 	$(MAKE) -C $(LIBFT_DIR)
 
 %.o: %.c include/push_swap.h
-	$(CC) $(CFLAGS) -Iinclude -c $< -o $@
+	$(CC) $(CFLAGS) -Iinclude -Ilibft -Ift_printf -c $< -o $@
 
 clean:
 	rm -f $(OBJS)
