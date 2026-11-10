@@ -6,12 +6,11 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:37:26 by username         #+#    #+#              */
-/*   Updated: 2026/11/09 20:15:51 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../ft_printf/libft.h"
-#include "../include/push_swap.h"
+#include "push_swap.h"
 
 static void	swap(t_list *stack)
 {

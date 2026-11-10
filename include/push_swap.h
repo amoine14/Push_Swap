@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   push_swap.h                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/09 13:16:31 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/06 16:31:43 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 01:55:47 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,10 +19,11 @@ typedef struct s_push_swap
 {
 	t_list	*stack_a;
 	t_list	*stack_b;
+	int		*numbers;
 }	t_push_swap;
 
 void	del(void *content);
-void	parse_push_swap(char **av);
+int		parse_push_swap(int ac, char **av, t_push_swap *data);
 void	sa(t_push_swap *data);
 void	sb(t_push_swap *data);
 void	ss(t_push_swap *data);
@@ -30,7 +31,14 @@ void	pa(t_push_swap *data);
 void	pb(t_push_swap *data);
 void	rb(t_push_swap *data);
 void	ra(t_push_swap *data);
+void	rr(t_push_swap *data);
+void	rrr(t_push_swap *data);
 void	rra(t_push_swap *data);
 void	rrb(t_push_swap *data);
+long	ft_atol_parsing(const char *str, int *error);
+void	keep_content(void *content);
+int		has_duplicate(t_list *stack, int number);
+int		clean_parse(t_push_swap *data, int *nb);
+void	clean_push_swap(t_push_swap *data);
 
 #endif

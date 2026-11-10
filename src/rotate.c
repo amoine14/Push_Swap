@@ -6,12 +6,11 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/09 09:09:24 by username         #+#    #+#              */
-/*   Updated: 2026/11/09 18:47:50 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../ft_printf/ft_printf.h"
-#include "../include/push_swap.h"
+#include "push_swap.h"
 
 static void	rotate(t_list **stack)
 {

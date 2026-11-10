@@ -6,11 +6,11 @@
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/09 11:08:13 by username         #+#    #+#              */
-/*   Updated: 2026/11/09 18:36:37 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../include/push_swap.h"
+#include "push_swap.h"
 
 void	pa(t_push_swap *data)
 {

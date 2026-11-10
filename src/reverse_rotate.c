@@ -1,16 +1,14 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                       :::      ::::::::    */
-/*   rotate_reverce.c                                  :+:      :+:    :+:    */
+/*   reverse_rotate.c                                  :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
 /*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/09 09:58:26 by username         #+#    #+#              */
-/*   Updated: 2026/11/09 19:42:28 by username        ###   ########.fr        */
+/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "../include/push_swap.h"
 
 static void	reverse_rotate(t_list **stack)
 {

@@ -3,17 +3,22 @@
 /*                                                       :::      ::::::::    */
 /*   utils.c                                           :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 17:05:01 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/06 17:54:05 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/10 01:56:53 by username         #+#    #+#              */
+/*   Updated: 2026/11/10 01:57:34 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../include/push_swap.h"
+#include "push_swap.h"
 
-void	del(void *content)
+int	has_duplicate(t_list *stack, int number)
 {
-	if (content)
-		free(content);
+	while (stack)
+	{
+		if (*(int *) stack->content == number)
+			return (1);
+		stack = stack->next;
+	}
+	return (0);
 }
