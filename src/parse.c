@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   parse.c                                           :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 17:10:51 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 03:40:58 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   parse.c                                            :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 17:10:51 by username          #+#    #+#             */
+/*   Updated: 2026/11/11 21:28:27 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,13 +66,13 @@ static int	parse_one_number(char *entry, t_push_swap *data, int *number)
 	return (1);
 }
 
-int	parse_push_swap(int ac, char **av, t_push_swap *data)
+int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 {
 	int	i;
 	int	*nb;
 
-	i = 1;
-	nb = malloc(sizeof(int) * (ac - 1));
+	i = start;
+	nb = malloc(sizeof(int) * (ac - start));
 	if (!nb)
 		return (0);
 	while (av[i])

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   push_swap.h                                       :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 16:31:43 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 04:01:53 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
+/*   Updated: 2026/11/11 21:34:03 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,14 @@
 
 # include "../ft_printf/ft_printf.h"
 # include "../libft/libft.h"
+
+typedef enum e_strategy
+{
+	SIMPLE,
+	MEDIUM,
+	COMPLEX,
+	ADAPTIVE
+}	t_strategy;
 
 typedef struct s_push_swap
 {
@@ -25,18 +33,11 @@ typedef struct s_push_swap
 	float		disorder;
 	t_strategy	strategy;
 	int			bench;
+	int			strategy_seen;
 }	t_push_swap;
 
-typedef enum e_strategy
-{
-	SIMPLE,
-	MEDIUM,
-	COMPLEX,
-	ADAPTIVE
-}	t_strategy;
-
 void	del(void *content);
-int		parse_push_swap(int ac, char **av, t_push_swap *data);
+int		parse_push_swap(int ac, char **av, int start, t_push_swap *data);
 void	sa(t_push_swap *data);
 void	sb(t_push_swap *data);
 void	ss(t_push_swap *data);
@@ -54,5 +55,12 @@ int		has_duplicate(t_list *stack, int number);
 int		clean_parse(t_push_swap *data, int *nb);
 void	clean_push_swap(t_push_swap *data);
 float	compute_disorder(int *numbers, int size);
+int		ft_strcmp(const char *s1, const char *s2);
+int		is_sorted(t_list *stack);
+void	simple_sort(t_push_swap *data);
+int		parse_options(int ac, char **av, t_push_swap *data);
+void	choix_algo(t_push_swap *data);
+void	medium_sort(void);
+void	complex_sort(void);
 
 #endif
