@@ -1,40 +1,59 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   ft_printf.c                                       :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 12:58:10 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:42:13 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   ft_printf.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/02 12:58:10 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 22:07:00 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../function_printf.h"
 
-int	ft_printf(const char *s, ...)
+static int	ft_vprintf_fd(int fd, const char *s, va_list *args)
 {
-	va_list	args;
-	int		len;
-	int		i;
+	int	len;
+	int	i;
 
 	i = 0;
 	len = 0;
-	va_start(args, s);
 	while (s[i])
 	{
 		if (s[i] == '%')
 		{
-			len += parse(&s[i + 1], &args);
+			len += parse(&s[i + 1], args, fd);
 			i++;
 		}
 		else
 		{
-			write(1, &s[i], 1);
+			write(fd, &s[i], 1);
 			len++;
 		}
 		i++;
 	}
+	return (len);
+}
+
+int	ft_printf(const char *s, ...)
+{
+	va_list	args;
+	int		len;
+
+	va_start(args, s);
+	len = ft_vprintf_fd(1, s, &args);
+	va_end(args);
+	return (len);
+}
+
+int	ft_dprintf(int fd, const char *s, ...)
+{
+	va_list	args;
+	int		len;
+
+	va_start(args, s);
+	len = ft_vprintf_fd(fd, s, &args);
 	va_end(args);
 	return (len);
 }

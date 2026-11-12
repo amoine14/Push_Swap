@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 21:29:02 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 21:31:46 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 22:02:41 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,8 +52,7 @@ static void	sort_bit(t_push_swap *data, int *tab, int bit)
 	i = 0;
 	while (i < data->size)
 	{
-		rank = find_rank(*(int *) data->stack_a->content,
-			tab, data->size);
+		rank = find_rank(*(int *) data->stack_a->content, tab, data->size);
 		if (get_bit(rank, bit) == 0)
 			pb(data);
 		else
@@ -72,7 +71,7 @@ void	complex_sort(t_push_swap *data)
 
 	if (!data || data->size <= 1)
 		return ;
-	tab = malloc(sizeof(int)*data->size);
+	tab = malloc(sizeof(int) * (data->size));
 	if (!tab)
 		return ;
 	copy_numbers(data, tab);

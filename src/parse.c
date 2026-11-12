@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 17:10:51 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 21:24:50 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 22:03:06 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,20 +42,6 @@ int	parse_one_number(char *entry, t_push_swap *data, int *number)
 	return (1);
 }
 
-int	find_rank(int number, int *tab, int size)
-{
-	int	i;
-
-	i = 0;
-	while (i < size)
-	{
-		if (tab[i] == number)
-			return (i);
-		i++;
-	}
-	return (-1);
-}
-
 static int	parse_argument(char *arg, t_push_swap *data, int *nb, int *index)
 {
 	int	result;
@@ -83,7 +69,7 @@ int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 	count = count_args(ac, av, start);
 	if (count <= 0)
 		return (clean_parse(data, NULL));
-	nb = malloc(sizeof(int)*count);
+	nb = malloc(sizeof(int) * (count));
 	if (!nb)
 		return (clean_parse(data, NULL));
 	i = start;

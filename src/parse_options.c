@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 19:26:25 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 20:40:23 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 21:56:06 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 static int	identify_option(char *argument, t_push_swap *data)
 {
-	if (ft_strcmp(argument, "--bench") == 0)
+	if (ft_strncmp(argument, "--bench", 8) == 0)
 	{
-		data->bench = 1;
+		data->bench_enabled = 1;
 		return (1);
 	}
 	if (data->strategy_seen == 1)

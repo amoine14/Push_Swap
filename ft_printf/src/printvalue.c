@@ -1,55 +1,54 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   printvalue.c                                      :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 11:20:42 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:42:10 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   printvalue.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/02 11:20:42 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 22:07:18 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../function_printf.h"
 
-int	printchar(char c)
+int	printchar(char c, int fd)
 {
-	write(1, &c, 1);
+	write(fd, &c, 1);
 	return (1);
 }
 
-int	printstr(char *str)
+int	printstr(char *str, int fd)
 {
 	int	i;
 
 	i = 0;
 	if (!str)
 	{
-		write(1, "(null)", 6);
+		write(fd, "(null)", 6);
 		return (6);
 	}
 	while (str[i])
 	{
-		write(1, &str[i], 1);
+		write(fd, &str[i], 1);
 		i++;
 	}
 	return (i);
 }
 
-int	printx(unsigned int nb)
+int	printx(unsigned int nb, int fd)
 {
 	char	*hex;
 	int		size;
 
-	size = 0;
 	hex = ft_tohexa(nb);
 	size = ft_strlen(hex);
-	write(1, hex, size);
+	write(fd, hex, size);
 	free(hex);
 	return (size);
 }
 
-int	print_x_maj(unsigned int nb)
+int	print_x_maj(unsigned int nb, int fd)
 {
 	char	*hex;
 	char	*hex_min;
@@ -59,24 +58,24 @@ int	print_x_maj(unsigned int nb)
 	hex = str_upper(hex_min);
 	free(hex_min);
 	size = ft_strlen(hex);
-	write(1, hex, size);
+	write(fd, hex, size);
 	free(hex);
 	return (size);
 }
 
-int	print_pointor(void *ptr)
+int	print_pointor(void *ptr, int fd)
 {
 	unsigned long	addr;
 	int				size;
 	char			*hex;
 
 	if (!ptr)
-		return (printstr("(nil)"));
+		return (printstr("(nil)", fd));
 	addr = (unsigned long) ptr;
 	hex = ft_tohexa(addr);
 	size = ft_strlen(hex);
-	write(1, "0x", 2);
-	write(1, hex, size);
+	write(fd, "0x", 2);
+	write(fd, hex, size);
 	free(hex);
 	return (size + 2);
 }

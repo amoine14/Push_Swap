@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   reverse_rotate.c                                  :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/09 09:58:26 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/12 07:42:40 by evanchoq        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   reverse_rotate.c                                   :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/09 09:58:26 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 21:50:20 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,12 +32,16 @@ void	rra(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_a);
 	write(1, "rra\n", 4);
+	data->bench.counts[OP_RRA]++;
+	data->bench.total++;
 }
 
 void	rrb(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_b);
 	write(1, "rrb\n", 4);
+	data->bench.counts[OP_RRB]++;
+	data->bench.total++;
 }
 
 void	rrr(t_push_swap *data)
@@ -45,4 +49,6 @@ void	rrr(t_push_swap *data)
 	reverse_rotate(&data->stack_a);
 	reverse_rotate(&data->stack_b);
 	write(1, "rrr\n", 4);
+	data->bench.counts[OP_RRR]++;
+	data->bench.total++;
 }

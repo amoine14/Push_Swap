@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 21:32:30 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 22:15:39 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,28 @@ typedef enum e_strategy
 	ADAPTIVE
 }	t_strategy;
 
+typedef enum e_operation
+{
+	OP_SA,
+	OP_SB,
+	OP_SS,
+	OP_PA,
+	OP_PB,
+	OP_RA,
+	OP_RB,
+	OP_RR,
+	OP_RRA,
+	OP_RRB,
+	OP_RRR,
+	OP_COUNT
+}	t_operation;
+
+typedef struct s_benchmark
+{
+	int	counts[OP_COUNT];
+	int	total;
+}	t_benchmark;
+
 typedef struct s_push_swap
 {
 	t_list		*stack_a;
@@ -32,8 +54,9 @@ typedef struct s_push_swap
 	int			size;
 	float		disorder;
 	t_strategy	strategy;
-	int			bench;
 	int			strategy_seen;
+	t_benchmark	bench;
+	int			bench_enabled;
 }	t_push_swap;
 
 void	del(void *content);
@@ -73,5 +96,7 @@ int		split_args(char *str, t_push_swap *data, int *index, int *tab);
 int		count_args(int ac, char **av, int start);
 int		test_entry(char *entry);
 void	free_split(char **tab);
+void	print_benchmark(t_push_swap *data);
+int		ft_dprintf(int fd, const char *chaine, ...);
 
 #endif

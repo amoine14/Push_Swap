@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 09:09:24 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 02:16:31 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 21:49:32 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,12 +30,16 @@ void	ra(t_push_swap *data)
 {
 	rotate(&data->stack_a);
 	write(1, "ra\n", 3);
+	data->bench.counts[OP_RA]++;
+	data->bench.total++;
 }
 
 void	rb(t_push_swap *data)
 {
 	rotate(&data->stack_b);
 	write(1, "rb\n", 3);
+	data->bench.counts[OP_RB]++;
+	data->bench.total++;
 }
 
 void	rr(t_push_swap *data)
@@ -43,4 +47,6 @@ void	rr(t_push_swap *data)
 	rotate(&data->stack_a);
 	rotate(&data->stack_b);
 	write(1, "rr\n", 3);
+	data->bench.counts[OP_RR]++;
+	data->bench.total++;
 }
