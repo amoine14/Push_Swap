@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 17:10:51 by username          #+#    #+#             */
-/*   Updated: 2026/11/11 21:28:27 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 02:18:01 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,11 +77,11 @@ int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 		return (0);
 	while (av[i])
 	{
-		if (!parse_one_number(av[i], data, &nb[i - 1]))
+		if (!parse_one_number(av[i], data, &nb[i - start]))
 			return (clean_parse(data, nb));
 		i++;
 	}
 	data->numbers = nb;
-	data->size = i - 1;
+	data->size = i - start;
 	return (1);
 }

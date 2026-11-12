@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 21:02:17 by username          #+#    #+#             */
-/*   Updated: 2026/11/11 21:36:53 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 01:25:50 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ void	choix_algo(t_push_swap *data)
 	if (data->strategy == SIMPLE)
 		simple_sort(data);
 	else if (data->strategy == MEDIUM)
-		medium_sort();
+		medium_sort(data);
 	else if (data->strategy == COMPLEX)
 		complex_sort();
 }

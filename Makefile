@@ -12,6 +12,7 @@ PRINTF = $(PRINTF_DIR)/libftprintf.a
 
 SRCS = src/main.c \
        src/parse.c \
+       src/parse_options.c \
        src/atol.c \
        src/clean.c \
        src/utils.c \
@@ -21,6 +22,7 @@ SRCS = src/main.c \
        src/reverse_rotate.c \
        src/simple.c \
        src/medium.c \
+       src/utils_medium.c \
        src/complex.c \
        src/disorder.c \
        src/adaptive.c

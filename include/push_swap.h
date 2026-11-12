@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
-/*   Updated: 2026/11/11 21:34:03 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 01:30:41 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,11 @@ int		is_sorted(t_list *stack);
 void	simple_sort(t_push_swap *data);
 int		parse_options(int ac, char **av, t_push_swap *data);
 void	choix_algo(t_push_swap *data);
-void	medium_sort(void);
+void	medium_sort(t_push_swap *data);
 void	complex_sort(void);
+void	sort_numbers(t_push_swap *data, int *tab);
+void	copy_numbers(t_push_swap *data, int *tab);
+int		find_max(t_push_swap *data);
+void	choix_algo(t_push_swap *data);
 
 #endif

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   rotate.c                                          :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/09 09:09:24 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   rotate.c                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/09 09:09:24 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 02:16:31 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,15 +29,18 @@ static void	rotate(t_list **stack)
 void	ra(t_push_swap *data)
 {
 	rotate(&data->stack_a);
+	write(1, "ra\n", 3);
 }
 
 void	rb(t_push_swap *data)
 {
 	rotate(&data->stack_b);
+	write(1, "rb\n", 3);
 }
 
 void	rr(t_push_swap *data)
 {
 	rotate(&data->stack_a);
 	rotate(&data->stack_b);
+	write(1, "rr\n", 3);
 }

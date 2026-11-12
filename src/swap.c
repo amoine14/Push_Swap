@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   swap.c                                            :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 16:37:26 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:04:11 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   swap.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 16:37:26 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 02:16:57 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,15 +26,18 @@ static void	swap(t_list *stack)
 void	sa(t_push_swap *data)
 {
 	swap(data->stack_a);
+	write(1, "sa\n", 3);
 }
 
 void	sb(t_push_swap *data)
 {
 	swap(data->stack_b);
+	write(1, "sb\n", 3);
 }
 
 void	ss(t_push_swap *data)
 {
 	swap(data->stack_a);
 	swap(data->stack_b);
+	write(1, "ss\n", 3);
 }
