@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 21:29:02 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 05:05:56 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/12 21:31:46 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,31 +30,59 @@ static int	get_bit(int number, int index)
 	return ((number >> index) & 1);
 }
 
-void	complex_sort(t_push_swap *data)
+static int	find_rank(int number, int *tab, int size)
 {
-	int	max;
-	int	bits;
-	int	index;
 	int	i;
 
-	max = data->size - 1;
-	bits = count_bits(max);
-	index = 0;
 	i = 0;
+	while (i < size)
+	{
+		if (tab[i] == number)
+			return (i);
+		i++;
+	}
+	return (-1);
+}
+
+static void	sort_bit(t_push_swap *data, int *tab, int bit)
+{
+	int	i;
+	int	rank;
+
+	i = 0;
+	while (i < data->size)
+	{
+		rank = find_rank(*(int *) data->stack_a->content,
+			tab, data->size);
+		if (get_bit(rank, bit) == 0)
+			pb(data);
+		else
+			ra(data);
+		i++;
+	}
+	while (data->stack_b)
+		pa(data);
+}
+
+void	complex_sort(t_push_swap *data)
+{
+	int	*tab;
+	int	bits;
+	int	index;
+
+	if (!data || data->size <= 1)
+		return ;
+	tab = malloc(sizeof(int)*data->size);
+	if (!tab)
+		return ;
+	copy_numbers(data, tab);
+	sort_numbers(data, tab);
+	bits = count_bits(data->size - 1);
+	index = 0;
 	while (index < bits)
 	{
-		while (i < data->size)
-		{
-			if (get_bit(*(int *) data->stack_a->content, index) == 0)
-				pb(data);
-			else
-				ra(data);
-			i++;
-		}
-		while (data->stack_b)
-		{
-			pa(data);
-		}
+		sort_bit(data, tab, index);
 		index++;
 	}
+	free(tab);
 }

@@ -1,4 +1,3 @@
-
 NAME = push_swap
 
 CC = cc
@@ -26,7 +25,7 @@ SRCS = src/main.c \
        src/complex.c \
        src/disorder.c \
        src/adaptive.c \
-       src/get_number_str.c
+       src/args.c
 
 OBJS = $(SRCS:.c=.o)
 

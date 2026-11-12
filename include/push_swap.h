@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   push_swap.h                                       :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/12 16:30:52 by evanchoq        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   push_swap.h                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 21:32:30 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,9 +67,11 @@ void	copy_numbers(t_push_swap *data, int *tab);
 int		find_max(t_push_swap *data);
 void	choix_algo(t_push_swap *data);
 int		*get_number_str(char *str);
-int		get_len_nb(char *str);
 int		parse_one_number(char *entry, t_push_swap *data, int *number);
 int		test_args(char *arg);
 int		split_args(char *str, t_push_swap *data, int *index, int *tab);
+int		count_args(int ac, char **av, int start);
+int		test_entry(char *entry);
+void	free_split(char **tab);
 
 #endif
