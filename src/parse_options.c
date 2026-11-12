@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   parse_options.c                                   :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/10 19:26:25 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 16:03:55 by username        ###   ########.fr        */
+/*   Created: 2026/11/10 19:26:25 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/12 16:34:56 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,10 +49,38 @@ int	parse_options(int ac, char **av, t_push_swap *data)
 	return (i);
 }
 
-int	test_args(t_push_swap *data, char *arg, int *index)
+int	test_args(char *arg)
 {
+	int	i;
+	int	work;
+
+	i = 0;
+	work = 0;
+	while (arg[i])
+	{
+		if (!ft_isdigit(arg[i]) || arg[i] != ' ')
+			return (-1);
+		if (arg[i] == ' ')
+			work = 1;
+		i++;
+	}
+	return (work);
 }
 
-char	**split_args(void)
+int	split_args(char *str, t_push_swap *data, int *index, int *tab)
 {
+	int		i;
+	char	**res;
+
+	i = 0;
+	res = ft_split(str, ' ');
+	if (!res)
+		return (-1);
+	while (res[i] != NULL)
+	{
+		parse_one_number(res[i], data, &tab[i]);
+		*index += 1;
+		i++;
+	}
+	return (*index);
 }

@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   parse.c                                           :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 17:10:51 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 15:56:54 by username        ###   ########.fr        */
+/*   Created: 2026/11/06 17:10:51 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/12 16:32:13 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ static int	test_entry(char *entry)
 	return (1);
 }
 
-static int	parse_one_number(char *entry, t_push_swap *data, int *number)
+int	parse_one_number(char *entry, t_push_swap *data, int *number)
 {
 	long	tmp;
 	int		error;
@@ -77,13 +77,14 @@ int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 		return (0);
 	while (av[i])
 	{
-		if (test_args())
+		if (!test_args(av[i]))
 		{
 			if (!parse_one_number(av[i], data, &nb[i - start]))
 				return (clean_parse(data, nb));
 		}
-		else
+		else if (test_args(av[i]))
 		{
+			index += split_args(av[1], data, &index, nb);
 		}
 		i++;
 	}
