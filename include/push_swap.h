@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/12 07:35:05 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/12 08:59:42 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,5 +66,7 @@ void	sort_numbers(t_push_swap *data, int *tab);
 void	copy_numbers(t_push_swap *data, int *tab);
 int		find_max(t_push_swap *data);
 void	choix_algo(t_push_swap *data);
+int		*get_number_str(char *str);
+int		get_len_nb(char *str);
 
 #endif
