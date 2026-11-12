@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   push_swap.h                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 01:30:41 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   push_swap.h                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/12 07:35:05 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,7 +61,7 @@ void	simple_sort(t_push_swap *data);
 int		parse_options(int ac, char **av, t_push_swap *data);
 void	choix_algo(t_push_swap *data);
 void	medium_sort(t_push_swap *data);
-void	complex_sort(void);
+void	complex_sort(t_push_swap *data);
 void	sort_numbers(t_push_swap *data, int *tab);
 void	copy_numbers(t_push_swap *data, int *tab);
 int		find_max(t_push_swap *data);

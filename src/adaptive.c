@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   adaptive.c                                         :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/11 21:02:17 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 01:25:50 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   adaptive.c                                        :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/11 21:02:17 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/12 07:36:42 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,5 +28,5 @@ void	choix_algo(t_push_swap *data)
 	else if (data->strategy == MEDIUM)
 		medium_sort(data);
 	else if (data->strategy == COMPLEX)
-		complex_sort();
+		complex_sort(data);
 }
