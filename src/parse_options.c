@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   parse_options.c                                    :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 19:26:25 by username          #+#    #+#             */
-/*   Updated: 2026/11/11 20:30:02 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   parse_options.c                                   :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/10 19:26:25 by username         #+#    #+#              */
+/*   Updated: 2026/11/12 16:03:55 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,4 +47,12 @@ int	parse_options(int ac, char **av, t_push_swap *data)
 		i++;
 	}
 	return (i);
+}
+
+int	test_args(t_push_swap *data, char *arg, int *index)
+{
+}
+
+char	**split_args(void)
+{
 }

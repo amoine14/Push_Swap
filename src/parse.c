@@ -1,18 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   parse.c                                            :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 17:10:51 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 02:18:01 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   parse.c                                           :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/06 17:10:51 by username         #+#    #+#              */
+/*   Updated: 2026/11/12 15:56:54 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-// Fonction temporaire
 
 static int	add_number(t_list **data, int *number)
 {
@@ -55,6 +53,7 @@ static int	parse_one_number(char *entry, t_push_swap *data, int *number)
 	if (!test_entry(entry))
 		return (0);
 	error = 0;
+	/*TEST ENTREE*/
 	tmp = ft_atol_parsing(entry, &error);
 	if (error)
 		return (0);
@@ -69,6 +68,7 @@ static int	parse_one_number(char *entry, t_push_swap *data, int *number)
 int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 {
 	int	i;
+	int	index;
 	int	*nb;
 
 	i = start;
@@ -77,8 +77,14 @@ int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 		return (0);
 	while (av[i])
 	{
-		if (!parse_one_number(av[i], data, &nb[i - start]))
-			return (clean_parse(data, nb));
+		if (test_args())
+		{
+			if (!parse_one_number(av[i], data, &nb[i - start]))
+				return (clean_parse(data, nb));
+		}
+		else
+		{
+		}
 		i++;
 	}
 	data->numbers = nb;
