@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   parse_options.c                                   :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/10 19:26:25 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/12 16:34:56 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/10 19:26:25 by username         #+#    #+#              */
+/*   Updated: 2026/11/12 16:48:29 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,11 +76,12 @@ int	split_args(char *str, t_push_swap *data, int *index, int *tab)
 	res = ft_split(str, ' ');
 	if (!res)
 		return (-1);
-	while (res[i] != NULL)
+	while (res[i])
 	{
-		parse_one_number(res[i], data, &tab[i]);
+		if (!parse_one_number(res[i], data, &tab[*index]));
+			return (clean_parse(data, tab));
 		*index += 1;
 		i++;
 	}
-	return (*index);
+	return (1);
 }

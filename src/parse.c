@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   parse.c                                           :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 17:10:51 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/12 16:32:13 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/11/06 17:10:51 by username         #+#    #+#              */
+/*   Updated: 2026/11/12 16:53:19 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,6 +70,7 @@ int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 	int	i;
 	int	index;
 	int	*nb;
+	int	decalage;
 
 	i = start;
 	nb = malloc(sizeof(int) * (ac - start));
@@ -77,14 +78,18 @@ int	parse_push_swap(int ac, char **av, int start, t_push_swap *data)
 		return (0);
 	while (av[i])
 	{
+		index = i + decalage;
 		if (!test_args(av[i]))
 		{
-			if (!parse_one_number(av[i], data, &nb[i - start]))
+			if (!parse_one_number(av[i], data, &nb[index - start]))
 				return (clean_parse(data, nb));
 		}
 		else if (test_args(av[i]))
+			decalage += split_args(av[1], data, &index, nb);
+		else
 		{
-			index += split_args(av[1], data, &index, nb);
+			clean_parse(data, nb);
+			return (0);
 		}
 		i++;
 	}
