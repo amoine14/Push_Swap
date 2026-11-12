@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   parse_options.c                                   :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/10 19:26:25 by username         #+#    #+#              */
-/*   Updated: 2026/11/12 16:48:29 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   parse_options.c                                    :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/10 19:26:25 by username          #+#    #+#             */
+/*   Updated: 2026/11/12 20:40:23 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,41 +47,4 @@ int	parse_options(int ac, char **av, t_push_swap *data)
 		i++;
 	}
 	return (i);
-}
-
-int	test_args(char *arg)
-{
-	int	i;
-	int	work;
-
-	i = 0;
-	work = 0;
-	while (arg[i])
-	{
-		if (!ft_isdigit(arg[i]) || arg[i] != ' ')
-			return (-1);
-		if (arg[i] == ' ')
-			work = 1;
-		i++;
-	}
-	return (work);
-}
-
-int	split_args(char *str, t_push_swap *data, int *index, int *tab)
-{
-	int		i;
-	char	**res;
-
-	i = 0;
-	res = ft_split(str, ' ');
-	if (!res)
-		return (-1);
-	while (res[i])
-	{
-		if (!parse_one_number(res[i], data, &tab[*index]));
-			return (clean_parse(data, tab));
-		*index += 1;
-		i++;
-	}
-	return (1);
 }
