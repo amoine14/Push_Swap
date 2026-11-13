@@ -26,7 +26,9 @@ SRCS = src/main.c \
        src/disorder.c \
        src/adaptive.c \
        src/args.c \
-       src/benchmark.c
+       src/benchmark.c \
+       get_next_line/get_next_line.c \
+       get_next_line/get_next_line_utils.c
 
 OBJS = $(SRCS:.c=.o)
 
