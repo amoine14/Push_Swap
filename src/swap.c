@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   swap.c                                             :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 16:37:26 by username          #+#    #+#             */
-/*   Updated: 2026/11/17 05:45:22 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   swap.c                                            :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/06 16:37:26 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/17 11:15:59 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ static void	swap(t_list *stack)
 void	sa(t_push_swap *data)
 {
 	swap(data->stack_a);
-	if (!data->checker_mode)
+	if (data->checker_mode == 0)
 		write(1, "sa\n", 3);
 	data->bench.counts[OP_SA]++;
 	data->bench.total++;
@@ -35,7 +35,7 @@ void	sa(t_push_swap *data)
 void	sb(t_push_swap *data)
 {
 	swap(data->stack_b);
-	if (!data->checker_mode)
+	if (data->checker_mode == 0)
 		write(1, "sb\n", 3);
 	data->bench.counts[OP_SB]++;
 	data->bench.total++;
@@ -45,7 +45,7 @@ void	ss(t_push_swap *data)
 {
 	swap(data->stack_a);
 	swap(data->stack_b);
-	if (!data->checker_mode)
+	if (data->checker_mode == 0)
 		write(1, "ss\n", 3);
 	data->bench.counts[OP_SS]++;
 	data->bench.total++;

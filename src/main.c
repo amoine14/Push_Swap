@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 17:24:38 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 21:56:23 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   main.c                                            :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/06 17:24:38 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/17 11:13:17 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,7 @@ int	main(int ac, char **av)
 	ft_bzero(&data, sizeof(data));
 	data.strategy = ADAPTIVE;
 	start = parse_options(ac, av, &data);
+	data.checker_mode = 0;
 	if (start < 0 || start == ac)
 	{
 		write(2, "Error\n", 6);

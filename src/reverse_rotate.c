@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   reverse_rotate.c                                   :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 09:58:26 by username          #+#    #+#             */
-/*   Updated: 2026/11/17 05:45:54 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   reverse_rotate.c                                  :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/09 09:58:26 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/17 11:16:24 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ static void	reverse_rotate(t_list **stack)
 void	rra(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_a);
-	if (!data->checker_mode)
+	if (data->checker_mode == 0)
 		write(1, "rra\n", 4);
 	data->bench.counts[OP_RRA]++;
 	data->bench.total++;
@@ -40,7 +40,7 @@ void	rra(t_push_swap *data)
 void	rrb(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_b);
-	if (!data->checker_mode)
+	if (data->checker_mode == 0)
 		write(1, "rrb\n", 4);
 	data->bench.counts[OP_RRB]++;
 	data->bench.total++;
@@ -50,7 +50,7 @@ void	rrr(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_a);
 	reverse_rotate(&data->stack_b);
-	if (!data->checker_mode)
+	if (data->checker_mode == 0)
 		write(1, "rrr\n", 4);
 	data->bench.counts[OP_RRR]++;
 	data->bench.total++;
