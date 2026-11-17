@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 09:58:26 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 21:50:20 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/17 05:45:54 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,8 @@ static void	reverse_rotate(t_list **stack)
 void	rra(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_a);
-	write(1, "rra\n", 4);
+	if (!data->checker_mode)
+		write(1, "rra\n", 4);
 	data->bench.counts[OP_RRA]++;
 	data->bench.total++;
 }
@@ -39,7 +40,8 @@ void	rra(t_push_swap *data)
 void	rrb(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_b);
-	write(1, "rrb\n", 4);
+	if (!data->checker_mode)
+		write(1, "rrb\n", 4);
 	data->bench.counts[OP_RRB]++;
 	data->bench.total++;
 }
@@ -48,7 +50,8 @@ void	rrr(t_push_swap *data)
 {
 	reverse_rotate(&data->stack_a);
 	reverse_rotate(&data->stack_b);
-	write(1, "rrr\n", 4);
+	if (!data->checker_mode)
+		write(1, "rrr\n", 4);
 	data->bench.counts[OP_RRR]++;
 	data->bench.total++;
 }

@@ -6,7 +6,7 @@
 /*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 22:15:39 by axlxm            ###   ########.fr       */
+/*   Updated: 2026/11/17 05:44:37 by axlxm            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,6 +57,7 @@ typedef struct s_push_swap
 	int			strategy_seen;
 	t_benchmark	bench;
 	int			bench_enabled;
+	int			checker_mode;
 }	t_push_swap;
 
 void	del(void *content);
@@ -98,5 +99,7 @@ int		test_entry(char *entry);
 void	free_split(char **tab);
 void	print_benchmark(t_push_swap *data);
 int		ft_dprintf(int fd, const char *chaine, ...);
+int		parse_checker(char *instruction, t_push_swap *data);
+int		test_checker(t_push_swap *data);
 
 #endif
