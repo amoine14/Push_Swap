@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   function_printf.h                                 :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/10/29 09:04:02 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/17 09:08:27 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/10/29 09:04:02 by amoine           #+#    #+#              */
+/*   Updated: 2026/11/17 13:30:47 by amoine          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 

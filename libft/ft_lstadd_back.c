@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   ft_lstadd_back.c                                  :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/10/26 15:45:12 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/10/28 15:40:03 by evanchoq        ###   ########.fr        */
+/*   Created: 2026/10/26 15:45:12 by amoine           #+#    #+#              */
+/*   Updated: 2026/11/17 13:30:59 by amoine          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 

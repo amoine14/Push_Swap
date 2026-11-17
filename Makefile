@@ -4,7 +4,7 @@ BONUS_NAME = checker
 
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
-INCLUDES = -Iinclude -Ilibft -Ift_printf -Iget_next_line
+INCLUDES = -Iinclude -Ilibft -Ift_printf
 
 LIBFT_DIR = libft
 LIBFT = $(LIBFT_DIR)/libft.a
@@ -21,8 +21,6 @@ COMMON_SRCS = src/parse.c \
               src/swap.c \
               src/rotate.c \
               src/reverse_rotate.c \
-              get_next_line/get_next_line.c \
-              get_next_line/get_next_line_utils.c
 
 SRCS = src/main.c \
        src/parse_options.c \

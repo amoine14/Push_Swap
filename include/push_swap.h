@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   push_swap.h                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 16:31:43 by username          #+#    #+#             */
-/*   Updated: 2026/11/17 05:44:37 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   push_swap.h                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/06 16:31:43 by amoine           #+#    #+#              */
+/*   Updated: 2026/11/17 13:30:53 by amoine          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -89,7 +89,6 @@ void	complex_sort(t_push_swap *data);
 void	sort_numbers(t_push_swap *data, int *tab);
 void	copy_numbers(t_push_swap *data, int *tab);
 int		find_max(t_push_swap *data);
-void	choix_algo(t_push_swap *data);
 int		*get_number_str(char *str);
 int		parse_one_number(char *entry, t_push_swap *data, int *number);
 int		test_args(char *arg);

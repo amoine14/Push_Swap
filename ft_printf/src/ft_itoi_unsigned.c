@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   ft_itoi_unsigned.c                                :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/02 13:50:36 by username         #+#    #+#              */
-/*   Updated: 2026/11/10 02:42:13 by username        ###   ########.fr        */
+/*   Created: 2026/11/02 13:50:36 by amoine           #+#    #+#              */
+/*   Updated: 2026/11/17 13:30:42 by amoine          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
