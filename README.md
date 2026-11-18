@@ -1,5 +1,9 @@
 *This project has been created as part of the 42 curriculum by evanchoq, amoine.*
 
+**evanchoq > functions, printf and libft implementation, short stack algorithm, testing**
+ 
+**amoine > algorithms, core, checker, testing**
+
 ### DESCRIPTION
 
 The aim of this program is to incresingly order a given stack of numbers, into the limits of an integer.
