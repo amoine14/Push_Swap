@@ -1,42 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   simple.c                                           :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: axlxm <axlxm@student.42.fr>                +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/11 15:08:09 by username          #+#    #+#             */
-/*   Updated: 2026/11/12 01:11:24 by axlxm            ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   simple.c                                          :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/11 15:08:09 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/18 09:57:49 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-static int	find_min(t_push_swap *data)
-{
-	t_list	*lst;
-	int		min;
-	int		index;
-	int		min_index;
-
-	if (!data || !data->stack_a)
-		return (-1);
-	lst = data->stack_a;
-	min = *(int *) lst->content;
-	index = 0;
-	min_index = 0;
-	while (lst)
-	{
-		if (*(int *) lst->content < min)
-		{
-			min = *(int *) lst->content;
-			min_index = index;
-		}
-		lst = lst->next;
-		index++;
-	}
-	return (min_index);
-}
 
 static void	min_to_top(t_push_swap *data)
 {

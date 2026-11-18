@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   adaptive.c                                        :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/11 21:02:17 by amoine           #+#    #+#              */
-/*   Updated: 2026/11/17 13:31:06 by amoine          ###   ########.fr        */
+/*   Created: 2026/11/11 21:02:17 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/18 10:00:49 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,9 @@ void	choix_algo(t_push_swap *data)
 		else
 			data->strategy = COMPLEX;
 	}
-	if (data->strategy == SIMPLE)
+	if (data->size <= 5)
+		count_value_algo(data);
+	else if (data->strategy == SIMPLE)
 		simple_sort(data);
 	else if (data->strategy == MEDIUM)
 		medium_sort(data);

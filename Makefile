@@ -22,6 +22,7 @@ COMMON_SRCS = src/parse.c \
               src/rotate.c \
               src/reverse_rotate.c \
               src/spetial.c \
+              src/count_value.c \
 
 SRCS = src/main.c \
        src/parse_options.c \

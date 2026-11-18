@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/18 08:32:07 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/18 09:55:36 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -101,5 +101,10 @@ int		ft_dprintf(int fd, const char *chaine, ...);
 int		parse_checker(char *instruction, t_push_swap *data);
 int		test_checker(t_push_swap *data);
 void	sort_two(t_push_swap *data);
+void	sort_three(t_push_swap *data);
+int		find_min(t_push_swap *data);
+void	sort_four(t_push_swap *data);
+void	sort_five(t_push_swap *data);
+void	count_value_algo(t_push_swap *data);
 
 #endif
