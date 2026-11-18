@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   push_swap.h                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/06 16:31:43 by amoine           #+#    #+#              */
-/*   Updated: 2026/11/17 13:30:53 by amoine          ###   ########.fr        */
+/*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/18 08:32:07 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -100,5 +100,6 @@ void	print_benchmark(t_push_swap *data);
 int		ft_dprintf(int fd, const char *chaine, ...);
 int		parse_checker(char *instruction, t_push_swap *data);
 int		test_checker(t_push_swap *data);
+void	sort_two(t_push_swap *data);
 
 #endif
