@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/06 16:31:43 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/18 09:55:36 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/19 13:07:09 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -106,5 +106,6 @@ int		find_min(t_push_swap *data);
 void	sort_four(t_push_swap *data);
 void	sort_five(t_push_swap *data);
 void	count_value_algo(t_push_swap *data);
+void	sort_six(t_push_swap *data);
 
 #endif

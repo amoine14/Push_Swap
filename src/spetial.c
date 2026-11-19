@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/18 08:22:38 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/18 09:31:30 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/19 13:06:46 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,5 +87,25 @@ void	sort_five(t_push_swap *data)
 	}
 	pb(data);
 	sort_four(data);
+	pa(data);
+}
+
+void	sort_six(t_push_swap *data)
+{
+	int	min;
+
+	min = find_min(data);
+	if (min <= 2)
+	{
+		while (min-- > 0)
+			ra(data);
+	}
+	else
+	{
+		while (min++ < 6)
+			rra(data);
+	}
+	pb(data);
+	sort_five(data);
 	pa(data);
 }

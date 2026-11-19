@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/18 09:42:47 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/18 09:57:57 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/19 13:07:58 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,4 +48,6 @@ void	count_value_algo(t_push_swap *data)
 		sort_four(data);
 	if (data->size == 5)
 		sort_five(data);
+	if (data->size == 6)
+		sort_six(data);
 }
