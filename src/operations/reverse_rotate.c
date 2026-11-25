@@ -1,0 +1,57 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                       :::      ::::::::    */
+/*   reverse_rotate.c                                  :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/25 06:49:43 by username         #+#    #+#              */
+/*   Updated: 2026/11/25 07:19:13 by username        ###   ########.fr        */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "operations.h"
+
+static void	reverse_rotate(t_list **stack)
+{
+	t_list	*last;
+	t_list	*second_last;
+
+	if (!stack || !*stack || !(*stack)->next)
+		return ;
+	second_last = *stack;
+	while (second_last->next->next)
+		second_last = second_last->next;
+	last = second_last->next;
+	second_last->next = NULL;
+	last->next = *stack;
+	*stack = last;
+}
+
+void	rra(t_push_swap *data)
+{
+	reverse_rotate(&data->stack_a);
+	if (!data->checker_mode)
+		write(1, "rra\n", 4);
+	data->bench.counts[OP_RRA]++;
+	data->bench.total++;
+}
+
+void	rrb(t_push_swap *data)
+{
+	reverse_rotate(&data->stack_b);
+	if (!data->checker_mode)
+		write(1, "rrb\n", 4);
+	data->bench.counts[OP_RRB]++;
+	data->bench.total++;
+}
+
+void	rrr(t_push_swap *data)
+{
+	reverse_rotate(&data->stack_a);
+	reverse_rotate(&data->stack_b);
+	if (!data->checker_mode)
+		write(1, "rrr\n", 4);
+	data->bench.counts[OP_RRR]++;
+	data->bench.total++;
+}
