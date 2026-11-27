@@ -3,10 +3,10 @@
 /*                                                       :::      ::::::::    */
 /*   algorithms.h                                      :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/25 06:59:05 by username         #+#    #+#              */
-/*   Updated: 2026/11/25 07:16:28 by username        ###   ########.fr        */
+/*   Created: 2026/11/25 06:59:05 by evanchoq         #+#    #+#              */
+/*   Updated: 2026/11/27 09:39:13 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,12 @@
 # define ALGORITHMS_H
 
 # include "typedef.h"
+
+int		get_pos(t_list *stack, int target);
+int		get_limit(int curr, int res_size, int total_size);
+void	init_sorted_tab(t_push_swap *data, int *tab);
+void	sort_int_tab(int *tab, int size);
+void	size_chunck(int nb_ac, int *res_size, int *nb_chunck);
+void	medium_sort(t_push_swap *data);
 
 #endif
