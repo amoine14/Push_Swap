@@ -6,7 +6,7 @@
 /*   By: evanchoq <evanchoq@student.42lehavre.fr>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/25 06:59:05 by evanchoq         #+#    #+#              */
-/*   Updated: 2026/11/27 09:39:13 by evanchoq        ###   ########.fr        */
+/*   Updated: 2026/11/27 11:20:48 by evanchoq        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,6 @@ void	init_sorted_tab(t_push_swap *data, int *tab);
 void	sort_int_tab(int *tab, int size);
 void	size_chunck(int nb_ac, int *res_size, int *nb_chunck);
 void	medium_sort(t_push_swap *data);
+void	simple_sort(t_push_swap *data);
 
 #endif

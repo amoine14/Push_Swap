@@ -44,8 +44,8 @@ void	push_chunk_b(t_push_swap *data, int *tab)
 		{
 			pb(data);
 			if (*(int *) data->stack_b->content
-					<= tab[limit - (res_size / 2)])
-			rb(data);
+				<= tab[limit - (res_size / 2)])
+				rb(data);
 			if (++pushed == current * res_size)
 				current++;
 		}
