@@ -6,7 +6,7 @@
 /*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 20:04:52 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:18:19 by amoine           ###   ########.fr       */
+/*   Updated: 2026/12/09 13:35:52 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,13 +34,13 @@ int	test_argument(char *argument)
 	return (1);
 }
 
-int	count_args(int nb_args, char **args, int start)
+int	count_values(int nb_args, char **args, int start)
 {
 	int		i;
-	int		count;
+	int		values;
 	char	**tab;
 
-	count = 0;
+	values = 0;
 	while (start < nb_args)
 	{
 		tab = ft_split(args[start], ' ');
@@ -52,11 +52,11 @@ int	count_args(int nb_args, char **args, int start)
 		i = 0;
 		while (tab[i])
 			i++;
-		count += i;
+		values += i;
 		free_split(tab);
 		start++;
 	}
-	return (count);
+	return (values);
 }
 
 int	test_args(char *argument)
@@ -73,29 +73,4 @@ int	test_args(char *argument)
 		i++;
 	}
 	return (0);
-}
-
-int	split_args(char *str, t_data *data, int *index, int *tab)
-{
-	// int		i;
-	// char	**res;
-	// res = ft_split(str, ' ');
-	// if (!res || !res[0])
-	// {
-	// 	free_split(res);
-	// 	return (0);
-	// }
-	// i = 0;
-	// while (res[i])
-	// {
-	// 	if (!parse_one_number(res[i], data, &tab[*index]))
-	// 	{
-	// 		free_split(res);
-	// 		return (0);
-	// 	}
-	// 	(*index)++;
-	// 	i++;
-	// }
-	// free_split(res);
-	return (1);
 }

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   typedef.h                                         :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/12/01 10:13:50 by amoine           #+#    #+#              */
-/*   Updated: 2026/12/01 11:53:18 by amoine          ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   typedef.h                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/01 10:13:50 by amoine            #+#    #+#             */
+/*   Updated: 2026/12/09 11:25:54 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,8 +51,8 @@ typedef struct s_benchmark
 
 typedef struct s_data
 {
-	t_list		stack_a;
-	t_list		stack_b;
+	t_list		*stack_a;
+	t_list		*stack_b;
 	int			*numbers;
 	int			tab_size;
 	float		disorder;
@@ -60,6 +60,7 @@ typedef struct s_data
 	int			bench_enabled;
 	t_strategy	strategy;
 	int			strategy_forced;
+	int			checker_mode;
 }	t_data;
 
 #endif

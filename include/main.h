@@ -6,7 +6,7 @@
 /*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 09:42:40 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:03:48 by amoine           ###   ########.fr       */
+/*   Updated: 2026/12/09 11:23:18 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,7 @@
 # include "typedef.h"
 # include "utils.h"
 # include "parsing.h"
+# include "algorithms.h"
+# include "operations.h"
 
 #endif
