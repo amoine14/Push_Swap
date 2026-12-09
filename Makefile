@@ -1,72 +1,86 @@
-
 NAME = push_swap
-BONUS_NAME = checker
 
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
-INCLUDES = -Iinclude -Ilibft -Ift_printf
-
-LIBFT_DIR = libft
-LIBFT = $(LIBFT_DIR)/libft.a
-
-PRINTF_DIR = ft_printf
+PRINTF_DIR = src/utils/ft_printf
 PRINTF = $(PRINTF_DIR)/libftprintf.a
+LIBFT_DIR = $(PRINTF_DIR)/libft
 
-COMMON_SRCS = src/algorithms/complex.c /
-			src/algorithms/.c
+INCLUDES = -Iinclude -I$(PRINTF_DIR) -I$(LIBFT_DIR)
 
-SRCS = src/main.c \
-       src/simple.c \
-       src/medium.c \
-       src/utils_medium.c \
-       src/complex.c \
-       src/disorder.c \
-       src/adaptive.c \
-       src/benchmark.c \
-       $(COMMON_SRCS)
+HEADERS =	include/main.h \
+			include/algorithms.h \
+			include/operations.h \
+			include/parsing.h \
+			include/typedef.h \
+			include/utils.h \
+			$(PRINTF_DIR)/ft_printf.h \
+			$(LIBFT_DIR)/libft.h
 
-BONUS_SRCS =	src/checker/main_checker_bonus.c \
-            	src/checker/parse_checker_bonus.c \
-            	src/checker/test_checker_bonus.c
-            	$(COMMON_SRCS)
+ALGO_SRCS =	src/algorithms/complex.c \
+			src/algorithms/dispatch.c \
+			src/algorithms/medium.c \
+			src/algorithms/medium_process.c \
+			src/algorithms/medium_tab.c \
+			src/algorithms/simple.c
+
+OP_SRCS =	src/operations/push.c \
+			src/operations/reverse_rotate.c \
+			src/operations/rotate.c \
+			src/operations/swap.c
+
+PARSE_SRCS =	src/parsing/count.c \
+				src/parsing/flags.c \
+				src/parsing/parsing.c \
+				src/parsing/split.c
+
+UTILS_SRCS =	src/utils/clean.c \
+				src/utils/disorder.c \
+				src/utils/ft_bzero.c \
+				src/utils/ft_isdigit.c \
+				src/utils/ft_split.c \
+				src/utils/parse_utils.c \
+				src/utils/stack_utils.c \
+				src/utils/strcmp.c
+
+LIST_SRCS =	src/utils/lists/ft_lstadd_back.c \
+			src/utils/lists/ft_lstadd_front.c \
+			src/utils/lists/ft_lstclear.c \
+			src/utils/lists/ft_lstnew.c \
+			src/utils/lists/ft_lstsize.c
+
+SRCS =	src/main.c \
+		src/benchmark.c \
+		$(ALGO_SRCS) \
+		$(OP_SRCS) \
+		$(PARSE_SRCS) \
+		$(UTILS_SRCS) \
+		$(LIST_SRCS)
 
 OBJS = $(SRCS:.c=.o)
-BONUS_OBJS = $(BONUS_SRCS:.c=.o)
-
-CHECKER_OBJS = src/checker/main_checker_bonus.o \
-               src/checker/parse_checker_bonus.o \
-               src/checker/test_checker_bonus.o
 
 all: $(NAME)
 
-bonus: $(NAME) $(BONUS_NAME)
+$(NAME): $(OBJS) $(PRINTF)
+	$(CC) $(CFLAGS) $(OBJS) $(PRINTF) -o $(NAME)
 
-$(NAME): $(OBJS) $(PRINTF) $(LIBFT)
-	$(CC) $(CFLAGS) $(OBJS) $(PRINTF) $(LIBFT) -o $(NAME)
-
-$(BONUS_NAME): $(BONUS_OBJS) $(PRINTF) $(LIBFT)
-	$(CC) $(CFLAGS) $(BONUS_OBJS) $(PRINTF) $(LIBFT) -o $(BONUS_NAME)
-
-$(PRINTF): $(LIBFT)
+$(PRINTF): FORCE
 	$(MAKE) -C $(PRINTF_DIR)
 
-$(LIBFT):
-	$(MAKE) -C $(LIBFT_DIR)
-
-%.o: %.c include/push_swap.h
+%.o: %.c $(HEADERS)
 	$(CC) $(CFLAGS) $(INCLUDES) -c $< -o $@
 
 clean:
-	rm -f $(OBJS) $(BONUS_OBJS)
+	rm -f $(OBJS)
 	$(MAKE) -C $(PRINTF_DIR) clean
-	$(MAKE) -C $(LIBFT_DIR) clean
 
 fclean: clean
-	rm -f $(NAME) $(BONUS_NAME)
+	rm -f $(NAME)
 	$(MAKE) -C $(PRINTF_DIR) fclean
-	$(MAKE) -C $(LIBFT_DIR) fclean
 
 re: fclean
 	$(MAKE) all
 
-.PHONY: all bonus clean fclean re
+FORCE:
+
+.PHONY: all clean fclean re FORCE

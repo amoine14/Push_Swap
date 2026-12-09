@@ -6,18 +6,12 @@
 /*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 10:13:50 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 11:25:54 by amoine           ###   ########.fr       */
+/*   Updated: 2026/12/09 16:41:04 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef TYPEDEF_H
 # define TYPEDEF_H
-
-typedef struct s_list
-{
-	int				*content;
-	struct s_list	*next;
-}	t_list;
 
 typedef enum e_strategy
 {

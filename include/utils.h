@@ -6,7 +6,7 @@
 /*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 10:43:47 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 13:59:56 by amoine           ###   ########.fr       */
+/*   Updated: 2026/12/09 16:27:28 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,12 @@
 
 float	disorder(int *numbers, int tab_size);
 void	ft_bzero(void *s, size_t n);
-int		find_max_position(t_list *stack);
 int		ft_strcmp(const char *s1, const char *s2);
 int		ft_isdigit(int c);
+
+//PARSING_UTILS.C
+int		has_duplicate(t_list *stack, int number);
+long	ft_atol_parsing(const char *str, int *error);
 
 //STACK_UTILS.C
 int	find_max_position(t_list *stack);

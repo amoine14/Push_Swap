@@ -26,33 +26,31 @@ static int	find_rank(int *sorted_numbers, int size, int value)
 	return (0);
 }
 
-void	push_to_a(t_data *data, int *sorted_numbers, int range)
+void	push_to_a(t_data *data)
 {
 	int	stack_size;
 	int	max_position;
 	int	rotations;
 
-	max_position = find_max_position(data);
-	if (max_position > stack_size / 2)
+	stack_size = ft_lstsize(data->stack_b);
+	while (data->stack_b)
 	{
-		rotations = stack_size - max_position;
-		while (rotations > 0)
+		max_position = find_max_position(data->stack_b);
+		if (max_position > stack_size / 2)
 		{
-			rrb(data);
-			rotations--;
+			rotations = stack_size - max_position;
+			while (rotations-- > 0)
+				rrb(data);
 		}
-	}
-	else
-	{
-		rotations = max_position;
-		while (rotations > 0)
+		else
 		{
-			rb(data);
-			rotations--;
+			rotations = max_position;
+			while (rotations-- > 0)
+				rb(data);
 		}
+		pa(data);
+		stack_size--;
 	}
-	pa(data);
-	stack_size--;
 }
 
 void	push_to_b(t_data *data, int *sorted_numbers, int range)

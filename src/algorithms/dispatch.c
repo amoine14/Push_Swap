@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   dispatch.c                                         :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 13:42:29 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 14:32:04 by amoine           ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   dispatch.c                                        :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: amoine <amoine@student.42lehavre.fr>      #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/09 13:42:29 by amoine           #+#    #+#              */
+/*   Updated: 2026/12/09 16:52:06 by amoine          ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,10 @@
 
 int	dispatch(t_data *data)
 {
-	if (data->tab_size <= 6)
-	{
-	}
-	else if (data->strategy == ADAPTIVE)
+	// if (data->tab_size <= 6)
+	// {
+	// }
+	/*else*/ if (data->strategy == ADAPTIVE)
 	{
 		if (data->disorder < 0.2)
 			simple(data);

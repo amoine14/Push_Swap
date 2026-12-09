@@ -71,11 +71,9 @@ void	complex(t_data *data)
 
 	if (!data || data->tab_size <= 1)
 		return ;
-	tab = malloc(sizeof(int) * (data->tab_size));
+	tab = init_tmp_tab(data);
 	if (!tab)
 		return ;
-	copy_numbers(data, tab);
-	sort_numbers(data, tab);
 	bits = count_bits(data->tab_size - 1);
 	index = 0;
 	while (index < bits)

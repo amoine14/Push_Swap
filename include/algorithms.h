@@ -29,7 +29,7 @@ int	*init_tmp_tab(t_data *data);
 
 //MEDIUM_PROCESS.C
 void	push_to_b(t_data *data, int *sorted_numbers, int range);
-void	push_to_a(t_data *data, int *sorted_numbers, int range);
+void	push_to_a(t_data *data);
 
 //COMPLEX.C
 void	complex(t_data *data);

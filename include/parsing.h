@@ -20,7 +20,8 @@ int	parsing(int nb_args, char **args, t_data *data);
 
 //COUNT.C
 int	test_argument(char *argument);
-int	count_values(int nb_args, char **args);
+int	count_values(int nb_args, char **args, int start);
+int	parse_one_arg(char *arg, t_data *data, int *number);
 int	test_args(char *argument);
 
 //FLAGS.C

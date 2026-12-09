@@ -32,7 +32,8 @@ int	medium(t_data *data)
 		return (0);
 	range = define_range(data->tab_size);
 	push_to_b(data, sorted_numbers, range);
-	push_to_a(data, sorted_numbers, range);
+	push_to_a(data);
+	free(sorted_numbers);
 	if (!is_sorted(data->stack_a))
 		return (0);
 	return (1);

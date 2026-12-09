@@ -12,7 +12,7 @@
 
 #include "operations.h"
 
-void	pa(t_push_swap *data)
+void	pa(t_data *data)
 {
 	t_list	*tmp;
 
@@ -27,7 +27,7 @@ void	pa(t_push_swap *data)
 	data->bench.total++;
 }
 
-void	pb(t_push_swap *data)
+void	pb(t_data *data)
 {
 	t_list	*tmp;
 

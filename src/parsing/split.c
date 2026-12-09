@@ -26,7 +26,7 @@ int	split_args(char *str, t_data *data, int *index, int *tab)
 	i = 0;
 	while (res[i])
 	{
-		if (!parse_one_number(res[i], data, &tab[*index]))
+		if (!parse_one_arg(res[i], data, &tab[*index]))
 		{
 			free_split(res);
 			return (0);
