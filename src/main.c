@@ -6,7 +6,7 @@
 /*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 09:43:42 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 13:35:07 by amoine           ###   ########.fr       */
+/*   Updated: 2026/12/09 15:04:44 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,9 +26,10 @@ int	main(int nb_args, char **args)
 		return (0);
 	}
 	data.disorder = disorder(data.numbers, data.tab_size);
-	(void) data;
-	/*test sorted*/
-	/*execution algo*/
-	/*clean*/
+	if (!is_sorted(data.stack_a))
+		dispatch(&data);
+	if (data.bench_enabled)
+		print_benchmark(&data);
+	clean_push_swap(&data);
 	return (0);
 }
