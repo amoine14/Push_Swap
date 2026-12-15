@@ -4,9 +4,8 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror
 PRINTF_DIR = src/utils/ft_printf
 PRINTF = $(PRINTF_DIR)/libftprintf.a
-LIBFT_DIR = $(PRINTF_DIR)/libft
 
-INCLUDES = -Iinclude -I$(PRINTF_DIR) -I$(LIBFT_DIR)
+INCLUDES = -Iinclude -I$(PRINTF_DIR)
 
 HEADERS =	include/main.h \
 			include/algorithms.h \
@@ -14,8 +13,7 @@ HEADERS =	include/main.h \
 			include/parsing.h \
 			include/typedef.h \
 			include/utils.h \
-			$(PRINTF_DIR)/ft_printf.h \
-			$(LIBFT_DIR)/libft.h
+			$(PRINTF_DIR)/ft_printf.h
 
 ALGO_SRCS =	src/algorithms/complex.c \
 			src/algorithms/dispatch.c \
