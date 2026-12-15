@@ -47,7 +47,10 @@ LIST_SRCS =	src/utils/lists/ft_lstadd_back.c \
 			src/utils/lists/ft_lstadd_front.c \
 			src/utils/lists/ft_lstclear.c \
 			src/utils/lists/ft_lstnew.c \
-			src/utils/lists/ft_lstsize.c
+			src/utils/lists/ft_lstsize.c \
+			src/utils/lists/ft_lstdelone.c \
+			src/utils/lists/ft_lstlast.c 
+
 
 SRCS =	src/main.c \
 		src/benchmark.c \
