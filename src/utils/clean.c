@@ -3,12 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   clean.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
+/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 01:33:10 by gtomasin          #+#    #+#             */
-/*   Updated: 2026/12/15 08:50:50 by gtomasin         ###   ########.fr       */
+/*   Created: 2026/12/15 16:50:06 by amoine            #+#    #+#             */
+/*   Updated: 2026/12/15 16:50:08 by amoine           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+
 
 #include "../../include/utils.h"
 
@@ -16,7 +18,6 @@ int	clean_parse(t_data *data, int *nb)
 {
 	ft_lstclear(&data->stack_a, keep_content);
 	free(nb);
-	write(2, "Error\n", 6);
 	return (0);
 }
 
