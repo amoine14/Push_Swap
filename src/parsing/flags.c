@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   flags.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 11:51:46 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 13:42:41 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 11:51:46 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:50:32 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
+#include "../../include/parsing.h"
 
 static int	identify_flag(char *argument, t_data *data)
 {

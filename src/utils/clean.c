@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   clean.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 01:33:10 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:04:28 by amoine           ###   ########.fr       */
+/*   Created: 2026/11/10 01:33:10 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:50:50 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../include/utils.h"
 
 int	clean_parse(t_data *data, int *nb)
 {

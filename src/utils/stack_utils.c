@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   stack_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 12:51:52 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 14:33:21 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 12:51:52 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:51:11 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../include/utils.h"
 
 int	find_max_position(t_list *stack)
 {

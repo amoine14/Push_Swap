@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isdigit.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 14:16:54 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:17:03 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 14:16:54 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:51:03 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../include/utils.h"
 
 int	ft_isdigit(int c)
 {

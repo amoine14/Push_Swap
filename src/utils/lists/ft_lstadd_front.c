@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_front.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/23 12:16:37 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:08:56 by amoine           ###   ########.fr       */
+/*   Created: 2026/10/23 12:16:37 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:34:28 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../../include/utils.h"
 
 void	ft_lstadd_front(t_list **lst, t_list *new)
 {

@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   count.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/12 20:04:52 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 13:35:52 by amoine           ###   ########.fr       */
+/*   Created: 2026/11/12 20:04:52 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:50:14 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
+#include "../../include/parsing.h"
 
 int	test_argument(char *argument)
 {

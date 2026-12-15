@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstnew.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/23 09:23:07 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:09:03 by amoine           ###   ########.fr       */
+/*   Created: 2026/10/23 09:23:07 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:34:22 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../../include/utils.h"
 
 t_list	*ft_lstnew(void *content)
 {

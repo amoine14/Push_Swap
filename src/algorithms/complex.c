@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   complex.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 14:32:35 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 14:39:07 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 14:32:35 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:44:37 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "algorithms.h"
+#include "../../include/algorithms.h"
 
 static int	count_bits(int max)
 {

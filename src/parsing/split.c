@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   split.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 13:33:10 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 13:34:13 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 13:33:10 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:50:29 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
+#include "../../include/parsing.h"
 
 int	split_args(char *str, t_data *data, int *index, int *tab)
 {

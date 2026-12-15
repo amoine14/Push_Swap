@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   medium.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 09:22:06 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 14:54:16 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 09:22:06 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:44:59 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "algorithms.h"
+#include "../../include/algorithms.h"
 
 static int	define_range(int size)
 {

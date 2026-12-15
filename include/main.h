@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.h                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 09:42:40 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 16:27:24 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 09:42:40 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:31:10 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 # include <stdlib.h>
 # include <limits.h>
 
-# include "ft_printf.h"
+# include "../src/utils/ft_printf/ft_printf.h"
 # include "typedef.h"
 # include "utils.h"
 # include "parsing.h"

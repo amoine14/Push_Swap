@@ -3,15 +3,21 @@
 /*                                                        :::      ::::::::   */
 /*   typedef.h                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 10:13:50 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 16:41:04 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 10:13:50 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:43:42 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef TYPEDEF_H
 # define TYPEDEF_H
+
+typedef struct s_list
+{
+	void			*content;
+	struct s_list	*next;
+}	t_list;
 
 typedef enum e_strategy
 {

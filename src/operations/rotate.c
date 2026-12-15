@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   rotate.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 09:09:24 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 11:26:09 by amoine           ###   ########.fr       */
+/*   Created: 2026/11/09 09:09:24 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:45:37 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "operations.h"
+#include "../../include/operations.h"
 
 static void	rotate(t_list **stack)
 {

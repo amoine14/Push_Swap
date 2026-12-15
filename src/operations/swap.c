@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/06 16:37:26 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 11:31:31 by amoine           ###   ########.fr       */
+/*   Created: 2026/11/06 16:37:26 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:45:40 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "operations.h"
+#include "../../include/operations.h"
 
 static void	swap(t_list *stack)
 {

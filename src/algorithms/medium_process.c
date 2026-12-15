@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   medium_process.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 10:19:54 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 13:12:34 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 10:19:54 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:44:50 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "algorithms.h"
+#include "../../include/algorithms.h"
 
 static int	find_rank(int *sorted_numbers, int size, int value)
 {

@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 10:46:51 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 16:00:58 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 10:46:51 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:50:31 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "parsing.h"
+#include "../../include/parsing.h"
 
 static int	add_number(t_list **data, int *number)
 {

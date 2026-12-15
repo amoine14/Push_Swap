@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 13:55:39 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 14:39:44 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 13:55:39 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:45:05 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "algorithms.h"
+#include "../../include/algorithms.h"
 
 static void	min_to_top(t_data *data)
 {

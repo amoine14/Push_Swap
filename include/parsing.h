@@ -3,16 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.h                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 10:49:47 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 13:36:29 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 10:49:47 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:43:52 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PARSING_H
 # define PARSING_H
-
 # include "main.h"
 
 //PARSING.C

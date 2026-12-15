@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   medium_tab.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/09 09:56:19 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 10:11:21 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/09 09:56:19 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:44:55 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "algorithms.h"
+#include "../../include/algorithms.h"
 
 static void	swap(int *a, int *b)
 {

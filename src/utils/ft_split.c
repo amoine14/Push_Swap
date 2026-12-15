@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/23 12:56:09 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:14:57 by amoine           ###   ########.fr       */
+/*   Created: 2026/10/23 12:56:09 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:51:05 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../include/utils.h"
 
 static int	get_word_len(char const *s, char c)
 {

@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 09:43:42 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 15:04:44 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 09:43:42 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:29:55 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "main.h"
+#include "../include/main.h"
 
 int	main(int nb_args, char **args)
 {

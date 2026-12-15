@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/23 14:45:20 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/01 14:08:54 by amoine           ###   ########.fr       */
+/*   Created: 2026/10/23 14:45:20 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:34:25 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../../include/utils.h"
 
 void	ft_lstclear(t_list **lst, void (*del)(void *))
 {

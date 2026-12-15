@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/09 09:58:26 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 11:24:32 by amoine           ###   ########.fr       */
+/*   Created: 2026/11/09 09:58:26 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:45:35 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "operations.h"
+#include "../../include/operations.h"
 
 static void	reverse_rotate(t_list **stack)
 {

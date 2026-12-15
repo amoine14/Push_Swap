@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   parse_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 01:05:50 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 16:00:05 by amoine           ###   ########.fr       */
+/*   Created: 2026/11/10 01:05:50 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:51:08 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "utils.h"
+#include "../../include/utils.h"
 
 static int	get_number_sign(const char *str, size_t *i)
 {

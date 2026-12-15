@@ -3,16 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   utils.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: amoine <amoine@student.42.fr>              +#+  +:+       +#+        */
+/*   By: gtomasin <gtomasin@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/01 10:43:47 by amoine            #+#    #+#             */
-/*   Updated: 2026/12/09 16:27:28 by amoine           ###   ########.fr       */
+/*   Created: 2026/12/01 10:43:47 by gtomasin          #+#    #+#             */
+/*   Updated: 2026/12/15 08:52:49 by gtomasin         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef UTILS_H
 # define UTILS_H
-
 # include "main.h"
 
 float	disorder(int *numbers, int tab_size);
@@ -42,6 +41,8 @@ void	ft_lstadd_front(t_list **lst, t_list *new);
 void	ft_lstclear(t_list **lst, void (*del)(void *));
 t_list	*ft_lstnew(void *content);
 int		ft_lstsize(t_list *lst);
+t_list	*ft_lstlast(t_list *lst);
+void	ft_lstdelone(t_list *lst, void (*del)(void *));
 
 //SPLIT.C
 char	**ft_split(char const *s, char c);
